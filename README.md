@@ -17,6 +17,7 @@ cask "<cask>"
 ## Casks
 
 - `omlx`: [oMLX](https://omlx.ai/), an LLM inference server for Apple Silicon, managed from the menu bar. Requires Apple Silicon and macOS 15 (Sequoia) or newer. `brew uninstall --zap` deletes `~/.omlx`, including downloaded models.
+- `msrx6`: Deftun's reader and writer software for MSR X6 magnetic stripe card encoders. Intel-only, so it runs under Rosetta 2.
 
 ## ArtCraft apps
 
